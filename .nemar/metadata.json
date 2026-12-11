@@ -1,0 +1,207 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Vargas-Irwin, Carlos E": {
+      "orcid": "0000-0002-3526-3754",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hosman, Tommy": {
+      "orcid": "0000-0003-4945-3708",
+      "affiliations": [
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Gusman, Jacob T": {
+      "orcid": "0000-0003-4605-9246",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Pun, Tsam Kiu": {
+      "orcid": "0000-0002-7257-7867",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Simeral, John D": {
+      "orcid": "0000-0002-6855-1963",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Singer-Clark, Tyler": {
+      "orcid": "0000-0001-8636-5075",
+      "affiliations": [
+        {
+          "name": "University of California, Davis",
+          "identifier": "https://ror.org/05rrcem69",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kapitonava, Anastasia": {
+      "orcid": "0009-0000-1319-1932"
+    },
+    "Nicolas, Claire": {
+      "orcid": "0000-0002-7761-3943",
+      "affiliations": [
+        {
+          "name": "Massachusetts General Hospital",
+          "identifier": "https://ror.org/002pd6e78",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Shah, Nishal P": {
+      "orcid": "0000-0002-1275-0381",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Avansino, Donald": {
+      "orcid": "0000-0002-7974-0153",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Kamdar, Foram": {
+      "orcid": "0009-0000-2734-3247",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Williams9, Ziv": {},
+    "Henderson, Jaimie M": {
+      "orcid": "0000-0002-3276-2267",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hochberg, Leigh R": {
+      "orcid": "0000-0003-0261-2273",
+      "affiliations": [
+        {
+          "name": "Providence VA Medical Center",
+          "identifier": "https://ror.org/041m0cc93",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.cvdncjtcq",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s42003-025-08557-z",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2024.08.23.608325",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001417",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001417",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Gesture encoding in human left precentral gyrus neuronal ensembles",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "856 MB (33 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS iEEG derivative of intracortical recordings from Utah microelectrode arrays in left precentral gyrus of two BrainGate2 clinical trial participants performing hand gestures. It contains 8,249 pre-epoched, smoothed 20 ms binned trials (threshold crossings and spike-band power) from open-loop and closed-loop blocks across 8 sessions. The data support analysis of how neuronal ensembles encode gestures.",
+  "methods_description": "20 ms binned threshold crossings and 250-5000 Hz spike-band power (8th-order IIR Butterworth) were computed, smoothed with a 200 ms Gaussian kernel, restricted to task-modulated features, and epoched into 2.0 s windows around the go cue. Epochs were concatenated into BrainVision IEEE_FLOAT_32 files during BIDS conversion.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "gesture encoding"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "BrainGate"
+    },
+    {
+      "term": "hand gestures"
+    }
+  ],
+  "source_hash": "44ea92961584882dee5da2458fddde7f47b884fabe99cd332c2576b465ec0c48"
+}
