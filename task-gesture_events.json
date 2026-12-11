@@ -1,0 +1,47 @@
+{
+  "onset": {
+    "Description": "Start of the 2.0 s trial epoch (-1.0 s before the go instruction)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the trial epoch (100 bins at 20 ms = 2.0 s)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Attempted gesture category combining dendrogram group, hand laterality, and flexion/extension",
+    "Levels": {
+      "grasp_right_flexion": "Attempted gesture: group=Grasp, laterality=Right, movement=Flexion",
+      "extension_left_extension": "Attempted gesture: group=Extension, laterality=Left, movement=Extension",
+      "abduction_left_extension": "Attempted gesture: group=Abduction, laterality=Left, movement=Extension",
+      "extension_right_extension": "Attempted gesture: group=Extension, laterality=Right, movement=Extension",
+      "abduction_right_extension": "Attempted gesture: group=Abduction, laterality=Right, movement=Extension",
+      "thumb_right_extension": "Attempted gesture: group=Thumb, laterality=Right, movement=Extension",
+      "thumb_left_extension": "Attempted gesture: group=Thumb, laterality=Left, movement=Extension",
+      "finger_flex_left_flexion": "Attempted gesture: group=Finger Flex., laterality=Left, movement=Flexion",
+      "wrist_left": "Attempted gesture: group=Wrist, laterality=Left, movement=n/a",
+      "finger_flex_right_flexion": "Attempted gesture: group=Finger Flex., laterality=Right, movement=Flexion",
+      "grasp_left_flexion": "Attempted gesture: group=Grasp, laterality=Left, movement=Flexion",
+      "thumb_left_flexion": "Attempted gesture: group=Thumb, laterality=Left, movement=Flexion",
+      "wrist_right": "Attempted gesture: group=Wrist, laterality=Right, movement=n/a",
+      "wrist_left_extension": "Attempted gesture: group=Wrist, laterality=Left, movement=Extension",
+      "wrist_right_extension": "Attempted gesture: group=Wrist, laterality=Right, movement=Extension",
+      "wrist_right_flexion": "Attempted gesture: group=Wrist, laterality=Right, movement=Flexion",
+      "wrist_left_flexion": "Attempted gesture: group=Wrist, laterality=Left, movement=Flexion",
+      "thumb_right_flexion": "Attempted gesture: group=Thumb, laterality=Right, movement=Flexion",
+      "do_nothing": "Attempted gesture: group=Do Nothing, laterality=n/a, movement=n/a"
+    }
+  },
+  "go_cue_onset": {
+    "Description": "Timestamp of the 'go' instruction (+1.0 s into the 2.0 s epoch)",
+    "Units": "s"
+  },
+  "dendrogram_group": {
+    "Description": "Gesture group label derived from T11 dendrogram (DGnames)"
+  },
+  "hand_laterality": {
+    "Description": "Left or Right hand laterality (LRnames), or n/a for bilateral/rest"
+  },
+  "flexion_extension": {
+    "Description": "Flexion or Extension designation (FlexExt), or n/a"
+  }
+}

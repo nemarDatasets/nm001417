@@ -1,0 +1,393 @@
+onset	duration	trial_type	go_cue_onset	dendrogram_group	hand_laterality	flexion_extension
+0.000000	2.000000	finger_flex_left_flexion	1.000000	Finger Flex.	Left	Flexion
+2.000000	2.000000	thumb_left_extension	3.000000	Thumb	Left	Extension
+4.000000	2.000000	grasp_left_flexion	5.000000	Grasp	Left	Flexion
+6.000000	2.000000	abduction_right_extension	7.000000	Abduction	Right	Extension
+8.000000	2.000000	wrist_right	9.000000	Wrist	Right	n/a
+10.000000	2.000000	thumb_left_flexion	11.000000	Thumb	Left	Flexion
+12.000000	2.000000	wrist_right_extension	13.000000	Wrist	Right	Extension
+14.000000	2.000000	grasp_right_flexion	15.000000	Grasp	Right	Flexion
+16.000000	2.000000	finger_flex_right_flexion	17.000000	Finger Flex.	Right	Flexion
+18.000000	2.000000	finger_flex_left_flexion	19.000000	Finger Flex.	Left	Flexion
+20.000000	2.000000	grasp_right_flexion	21.000000	Grasp	Right	Flexion
+22.000000	2.000000	do_nothing	23.000000	Do Nothing	n/a	n/a
+24.000000	2.000000	finger_flex_left_flexion	25.000000	Finger Flex.	Left	Flexion
+26.000000	2.000000	wrist_left	27.000000	Wrist	Left	n/a
+28.000000	2.000000	grasp_left_flexion	29.000000	Grasp	Left	Flexion
+30.000000	2.000000	extension_right_extension	31.000000	Extension	Right	Extension
+32.000000	2.000000	finger_flex_left_flexion	33.000000	Finger Flex.	Left	Flexion
+34.000000	2.000000	abduction_left_extension	35.000000	Abduction	Left	Extension
+36.000000	2.000000	wrist_left_flexion	37.000000	Wrist	Left	Flexion
+38.000000	2.000000	wrist_right	39.000000	Wrist	Right	n/a
+40.000000	2.000000	thumb_right_flexion	41.000000	Thumb	Right	Flexion
+42.000000	2.000000	wrist_left	43.000000	Wrist	Left	n/a
+44.000000	2.000000	finger_flex_right_flexion	45.000000	Finger Flex.	Right	Flexion
+46.000000	2.000000	grasp_right_flexion	47.000000	Grasp	Right	Flexion
+48.000000	2.000000	extension_right_extension	49.000000	Extension	Right	Extension
+50.000000	2.000000	extension_left_extension	51.000000	Extension	Left	Extension
+52.000000	2.000000	extension_right_extension	53.000000	Extension	Right	Extension
+54.000000	2.000000	grasp_left_flexion	55.000000	Grasp	Left	Flexion
+56.000000	2.000000	wrist_right	57.000000	Wrist	Right	n/a
+58.000000	2.000000	wrist_right_flexion	59.000000	Wrist	Right	Flexion
+60.000000	2.000000	finger_flex_right_flexion	61.000000	Finger Flex.	Right	Flexion
+62.000000	2.000000	extension_right_extension	63.000000	Extension	Right	Extension
+64.000000	2.000000	wrist_left_extension	65.000000	Wrist	Left	Extension
+66.000000	2.000000	abduction_right_extension	67.000000	Abduction	Right	Extension
+68.000000	2.000000	thumb_right_extension	69.000000	Thumb	Right	Extension
+70.000000	2.000000	wrist_left	71.000000	Wrist	Left	n/a
+72.000000	2.000000	extension_left_extension	73.000000	Extension	Left	Extension
+74.000000	2.000000	grasp_left_flexion	75.000000	Grasp	Left	Flexion
+76.000000	2.000000	grasp_right_flexion	77.000000	Grasp	Right	Flexion
+78.000000	2.000000	extension_right_extension	79.000000	Extension	Right	Extension
+80.000000	2.000000	extension_left_extension	81.000000	Extension	Left	Extension
+82.000000	2.000000	thumb_right_extension	83.000000	Thumb	Right	Extension
+84.000000	2.000000	wrist_right	85.000000	Wrist	Right	n/a
+86.000000	2.000000	finger_flex_right_flexion	87.000000	Finger Flex.	Right	Flexion
+88.000000	2.000000	wrist_left	89.000000	Wrist	Left	n/a
+90.000000	2.000000	extension_left_extension	91.000000	Extension	Left	Extension
+92.000000	2.000000	extension_left_extension	93.000000	Extension	Left	Extension
+94.000000	2.000000	abduction_left_extension	95.000000	Abduction	Left	Extension
+96.000000	2.000000	thumb_left_extension	97.000000	Thumb	Left	Extension
+98.000000	2.000000	extension_right_extension	99.000000	Extension	Right	Extension
+100.000000	2.000000	finger_flex_right_flexion	101.000000	Finger Flex.	Right	Flexion
+102.000000	2.000000	wrist_right	103.000000	Wrist	Right	n/a
+104.000000	2.000000	grasp_left_flexion	105.000000	Grasp	Left	Flexion
+106.000000	2.000000	grasp_right_flexion	107.000000	Grasp	Right	Flexion
+108.000000	2.000000	thumb_right_extension	109.000000	Thumb	Right	Extension
+110.000000	2.000000	wrist_left	111.000000	Wrist	Left	n/a
+112.000000	2.000000	wrist_left	113.000000	Wrist	Left	n/a
+114.000000	2.000000	wrist_left_flexion	115.000000	Wrist	Left	Flexion
+116.000000	2.000000	grasp_left_flexion	117.000000	Grasp	Left	Flexion
+118.000000	2.000000	finger_flex_right_flexion	119.000000	Finger Flex.	Right	Flexion
+120.000000	2.000000	extension_left_extension	121.000000	Extension	Left	Extension
+122.000000	2.000000	wrist_left_extension	123.000000	Wrist	Left	Extension
+124.000000	2.000000	wrist_left	125.000000	Wrist	Left	n/a
+126.000000	2.000000	grasp_right_flexion	127.000000	Grasp	Right	Flexion
+128.000000	2.000000	thumb_left_extension	129.000000	Thumb	Left	Extension
+130.000000	2.000000	thumb_left_extension	131.000000	Thumb	Left	Extension
+132.000000	2.000000	finger_flex_left_flexion	133.000000	Finger Flex.	Left	Flexion
+134.000000	2.000000	thumb_right_flexion	135.000000	Thumb	Right	Flexion
+136.000000	2.000000	extension_right_extension	137.000000	Extension	Right	Extension
+138.000000	2.000000	extension_left_extension	139.000000	Extension	Left	Extension
+140.000000	2.000000	do_nothing	141.000000	Do Nothing	n/a	n/a
+142.000000	2.000000	extension_left_extension	143.000000	Extension	Left	Extension
+144.000000	2.000000	extension_left_extension	145.000000	Extension	Left	Extension
+146.000000	2.000000	abduction_left_extension	147.000000	Abduction	Left	Extension
+148.000000	2.000000	wrist_left	149.000000	Wrist	Left	n/a
+150.000000	2.000000	extension_right_extension	151.000000	Extension	Right	Extension
+152.000000	2.000000	grasp_right_flexion	153.000000	Grasp	Right	Flexion
+154.000000	2.000000	finger_flex_left_flexion	155.000000	Finger Flex.	Left	Flexion
+156.000000	2.000000	grasp_left_flexion	157.000000	Grasp	Left	Flexion
+158.000000	2.000000	wrist_right_flexion	159.000000	Wrist	Right	Flexion
+160.000000	2.000000	abduction_left_extension	161.000000	Abduction	Left	Extension
+162.000000	2.000000	extension_right_extension	163.000000	Extension	Right	Extension
+164.000000	2.000000	extension_left_extension	165.000000	Extension	Left	Extension
+166.000000	2.000000	finger_flex_left_flexion	167.000000	Finger Flex.	Left	Flexion
+168.000000	2.000000	finger_flex_left_flexion	169.000000	Finger Flex.	Left	Flexion
+170.000000	2.000000	abduction_right_extension	171.000000	Abduction	Right	Extension
+172.000000	2.000000	grasp_left_flexion	173.000000	Grasp	Left	Flexion
+174.000000	2.000000	extension_right_extension	175.000000	Extension	Right	Extension
+176.000000	2.000000	wrist_right	177.000000	Wrist	Right	n/a
+178.000000	2.000000	wrist_right_extension	179.000000	Wrist	Right	Extension
+180.000000	2.000000	wrist_right	181.000000	Wrist	Right	n/a
+182.000000	2.000000	thumb_right_extension	183.000000	Thumb	Right	Extension
+184.000000	2.000000	finger_flex_right_flexion	185.000000	Finger Flex.	Right	Flexion
+186.000000	2.000000	abduction_right_extension	187.000000	Abduction	Right	Extension
+188.000000	2.000000	finger_flex_right_flexion	189.000000	Finger Flex.	Right	Flexion
+190.000000	2.000000	thumb_left_flexion	191.000000	Thumb	Left	Flexion
+192.000000	2.000000	wrist_right	193.000000	Wrist	Right	n/a
+194.000000	2.000000	grasp_right_flexion	195.000000	Grasp	Right	Flexion
+196.000000	2.000000	wrist_right	197.000000	Wrist	Right	n/a
+198.000000	2.000000	grasp_right_flexion	199.000000	Grasp	Right	Flexion
+200.000000	2.000000	extension_left_extension	201.000000	Extension	Left	Extension
+202.000000	2.000000	extension_right_extension	203.000000	Extension	Right	Extension
+204.000000	2.000000	finger_flex_left_flexion	205.000000	Finger Flex.	Left	Flexion
+206.000000	2.000000	finger_flex_right_flexion	207.000000	Finger Flex.	Right	Flexion
+208.000000	2.000000	grasp_left_flexion	209.000000	Grasp	Left	Flexion
+210.000000	2.000000	finger_flex_left_flexion	211.000000	Finger Flex.	Left	Flexion
+212.000000	2.000000	extension_right_extension	213.000000	Extension	Right	Extension
+214.000000	2.000000	thumb_right_flexion	215.000000	Thumb	Right	Flexion
+216.000000	2.000000	wrist_left_extension	217.000000	Wrist	Left	Extension
+218.000000	2.000000	grasp_right_flexion	219.000000	Grasp	Right	Flexion
+220.000000	2.000000	finger_flex_left_flexion	221.000000	Finger Flex.	Left	Flexion
+222.000000	2.000000	wrist_left_flexion	223.000000	Wrist	Left	Flexion
+224.000000	2.000000	thumb_left_flexion	225.000000	Thumb	Left	Flexion
+226.000000	2.000000	finger_flex_left_flexion	227.000000	Finger Flex.	Left	Flexion
+228.000000	2.000000	wrist_right	229.000000	Wrist	Right	n/a
+230.000000	2.000000	wrist_right_flexion	231.000000	Wrist	Right	Flexion
+232.000000	2.000000	finger_flex_right_flexion	233.000000	Finger Flex.	Right	Flexion
+234.000000	2.000000	extension_left_extension	235.000000	Extension	Left	Extension
+236.000000	2.000000	wrist_right	237.000000	Wrist	Right	n/a
+238.000000	2.000000	extension_left_extension	239.000000	Extension	Left	Extension
+240.000000	2.000000	grasp_left_flexion	241.000000	Grasp	Left	Flexion
+242.000000	2.000000	abduction_right_extension	243.000000	Abduction	Right	Extension
+244.000000	2.000000	grasp_left_flexion	245.000000	Grasp	Left	Flexion
+246.000000	2.000000	thumb_right_extension	247.000000	Thumb	Right	Extension
+248.000000	2.000000	extension_left_extension	249.000000	Extension	Left	Extension
+250.000000	2.000000	extension_right_extension	251.000000	Extension	Right	Extension
+252.000000	2.000000	grasp_left_flexion	253.000000	Grasp	Left	Flexion
+254.000000	2.000000	finger_flex_right_flexion	255.000000	Finger Flex.	Right	Flexion
+256.000000	2.000000	thumb_left_extension	257.000000	Thumb	Left	Extension
+258.000000	2.000000	extension_left_extension	259.000000	Extension	Left	Extension
+260.000000	2.000000	grasp_right_flexion	261.000000	Grasp	Right	Flexion
+262.000000	2.000000	grasp_right_flexion	263.000000	Grasp	Right	Flexion
+264.000000	2.000000	finger_flex_right_flexion	265.000000	Finger Flex.	Right	Flexion
+266.000000	2.000000	wrist_right_extension	267.000000	Wrist	Right	Extension
+268.000000	2.000000	abduction_left_extension	269.000000	Abduction	Left	Extension
+270.000000	2.000000	wrist_left	271.000000	Wrist	Left	n/a
+272.000000	2.000000	extension_right_extension	273.000000	Extension	Right	Extension
+274.000000	2.000000	do_nothing	275.000000	Do Nothing	n/a	n/a
+276.000000	2.000000	wrist_left	277.000000	Wrist	Left	n/a
+278.000000	2.000000	wrist_right	279.000000	Wrist	Right	n/a
+280.000000	2.000000	abduction_right_extension	281.000000	Abduction	Right	Extension
+282.000000	2.000000	wrist_left	283.000000	Wrist	Left	n/a
+284.000000	2.000000	extension_right_extension	285.000000	Extension	Right	Extension
+286.000000	2.000000	thumb_right_extension	287.000000	Thumb	Right	Extension
+288.000000	2.000000	abduction_left_extension	289.000000	Abduction	Left	Extension
+290.000000	2.000000	wrist_left	291.000000	Wrist	Left	n/a
+292.000000	2.000000	thumb_left_extension	293.000000	Thumb	Left	Extension
+294.000000	2.000000	finger_flex_left_flexion	295.000000	Finger Flex.	Left	Flexion
+296.000000	2.000000	thumb_left_extension	297.000000	Thumb	Left	Extension
+298.000000	2.000000	thumb_right_flexion	299.000000	Thumb	Right	Flexion
+300.000000	2.000000	abduction_right_extension	301.000000	Abduction	Right	Extension
+302.000000	2.000000	extension_right_extension	303.000000	Extension	Right	Extension
+304.000000	2.000000	grasp_right_flexion	305.000000	Grasp	Right	Flexion
+306.000000	2.000000	grasp_left_flexion	307.000000	Grasp	Left	Flexion
+308.000000	2.000000	extension_left_extension	309.000000	Extension	Left	Extension
+310.000000	2.000000	thumb_left_extension	311.000000	Thumb	Left	Extension
+312.000000	2.000000	extension_right_extension	313.000000	Extension	Right	Extension
+314.000000	2.000000	extension_left_extension	315.000000	Extension	Left	Extension
+316.000000	2.000000	extension_left_extension	317.000000	Extension	Left	Extension
+318.000000	2.000000	thumb_right_extension	319.000000	Thumb	Right	Extension
+320.000000	2.000000	extension_right_extension	321.000000	Extension	Right	Extension
+322.000000	2.000000	extension_right_extension	323.000000	Extension	Right	Extension
+324.000000	2.000000	grasp_right_flexion	325.000000	Grasp	Right	Flexion
+326.000000	2.000000	wrist_right	327.000000	Wrist	Right	n/a
+328.000000	2.000000	finger_flex_right_flexion	329.000000	Finger Flex.	Right	Flexion
+330.000000	2.000000	wrist_left_extension	331.000000	Wrist	Left	Extension
+332.000000	2.000000	abduction_left_extension	333.000000	Abduction	Left	Extension
+334.000000	2.000000	finger_flex_left_flexion	335.000000	Finger Flex.	Left	Flexion
+336.000000	2.000000	wrist_left	337.000000	Wrist	Left	n/a
+338.000000	2.000000	thumb_right_extension	339.000000	Thumb	Right	Extension
+340.000000	2.000000	finger_flex_right_flexion	341.000000	Finger Flex.	Right	Flexion
+342.000000	2.000000	thumb_left_flexion	343.000000	Thumb	Left	Flexion
+344.000000	2.000000	wrist_right_flexion	345.000000	Wrist	Right	Flexion
+346.000000	2.000000	wrist_right	347.000000	Wrist	Right	n/a
+348.000000	2.000000	wrist_left	349.000000	Wrist	Left	n/a
+350.000000	2.000000	wrist_right	351.000000	Wrist	Right	n/a
+352.000000	2.000000	finger_flex_left_flexion	353.000000	Finger Flex.	Left	Flexion
+354.000000	2.000000	wrist_left	355.000000	Wrist	Left	n/a
+356.000000	2.000000	extension_left_extension	357.000000	Extension	Left	Extension
+358.000000	2.000000	finger_flex_right_flexion	359.000000	Finger Flex.	Right	Flexion
+360.000000	2.000000	extension_right_extension	361.000000	Extension	Right	Extension
+362.000000	2.000000	finger_flex_right_flexion	363.000000	Finger Flex.	Right	Flexion
+364.000000	2.000000	abduction_right_extension	365.000000	Abduction	Right	Extension
+366.000000	2.000000	wrist_right	367.000000	Wrist	Right	n/a
+368.000000	2.000000	wrist_left	369.000000	Wrist	Left	n/a
+370.000000	2.000000	grasp_right_flexion	371.000000	Grasp	Right	Flexion
+372.000000	2.000000	grasp_left_flexion	373.000000	Grasp	Left	Flexion
+374.000000	2.000000	finger_flex_left_flexion	375.000000	Finger Flex.	Left	Flexion
+376.000000	2.000000	wrist_left_flexion	377.000000	Wrist	Left	Flexion
+378.000000	2.000000	do_nothing	379.000000	Do Nothing	n/a	n/a
+380.000000	2.000000	extension_left_extension	381.000000	Extension	Left	Extension
+382.000000	2.000000	wrist_right_extension	383.000000	Wrist	Right	Extension
+384.000000	2.000000	abduction_left_extension	385.000000	Abduction	Left	Extension
+386.000000	2.000000	grasp_right_flexion	387.000000	Grasp	Right	Flexion
+388.000000	2.000000	grasp_left_flexion	389.000000	Grasp	Left	Flexion
+390.000000	2.000000	grasp_left_flexion	391.000000	Grasp	Left	Flexion
+392.000000	2.000000	extension_left_extension	393.000000	Extension	Left	Extension
+394.000000	2.000000	extension_right_extension	395.000000	Extension	Right	Extension
+396.000000	2.000000	wrist_left	397.000000	Wrist	Left	n/a
+398.000000	2.000000	extension_left_extension	399.000000	Extension	Left	Extension
+400.000000	2.000000	extension_left_extension	401.000000	Extension	Left	Extension
+402.000000	2.000000	finger_flex_right_flexion	403.000000	Finger Flex.	Right	Flexion
+404.000000	2.000000	wrist_left	405.000000	Wrist	Left	n/a
+406.000000	2.000000	wrist_right	407.000000	Wrist	Right	n/a
+408.000000	2.000000	finger_flex_left_flexion	409.000000	Finger Flex.	Left	Flexion
+410.000000	2.000000	abduction_left_extension	411.000000	Abduction	Left	Extension
+412.000000	2.000000	grasp_left_flexion	413.000000	Grasp	Left	Flexion
+414.000000	2.000000	abduction_left_extension	415.000000	Abduction	Left	Extension
+416.000000	2.000000	extension_right_extension	417.000000	Extension	Right	Extension
+418.000000	2.000000	extension_right_extension	419.000000	Extension	Right	Extension
+420.000000	2.000000	wrist_left_extension	421.000000	Wrist	Left	Extension
+422.000000	2.000000	thumb_right_extension	423.000000	Thumb	Right	Extension
+424.000000	2.000000	finger_flex_left_flexion	425.000000	Finger Flex.	Left	Flexion
+426.000000	2.000000	grasp_right_flexion	427.000000	Grasp	Right	Flexion
+428.000000	2.000000	extension_left_extension	429.000000	Extension	Left	Extension
+430.000000	2.000000	grasp_left_flexion	431.000000	Grasp	Left	Flexion
+432.000000	2.000000	grasp_right_flexion	433.000000	Grasp	Right	Flexion
+434.000000	2.000000	grasp_right_flexion	435.000000	Grasp	Right	Flexion
+436.000000	2.000000	finger_flex_left_flexion	437.000000	Finger Flex.	Left	Flexion
+438.000000	2.000000	finger_flex_right_flexion	439.000000	Finger Flex.	Right	Flexion
+440.000000	2.000000	grasp_left_flexion	441.000000	Grasp	Left	Flexion
+442.000000	2.000000	wrist_left_flexion	443.000000	Wrist	Left	Flexion
+444.000000	2.000000	grasp_left_flexion	445.000000	Grasp	Left	Flexion
+446.000000	2.000000	finger_flex_right_flexion	447.000000	Finger Flex.	Right	Flexion
+448.000000	2.000000	wrist_left	449.000000	Wrist	Left	n/a
+450.000000	2.000000	extension_left_extension	451.000000	Extension	Left	Extension
+452.000000	2.000000	thumb_left_extension	453.000000	Thumb	Left	Extension
+454.000000	2.000000	abduction_right_extension	455.000000	Abduction	Right	Extension
+456.000000	2.000000	grasp_right_flexion	457.000000	Grasp	Right	Flexion
+458.000000	2.000000	wrist_right	459.000000	Wrist	Right	n/a
+460.000000	2.000000	extension_right_extension	461.000000	Extension	Right	Extension
+462.000000	2.000000	wrist_right	463.000000	Wrist	Right	n/a
+464.000000	2.000000	wrist_right_extension	465.000000	Wrist	Right	Extension
+466.000000	2.000000	finger_flex_left_flexion	467.000000	Finger Flex.	Left	Flexion
+468.000000	2.000000	wrist_right_flexion	469.000000	Wrist	Right	Flexion
+470.000000	2.000000	abduction_right_extension	471.000000	Abduction	Right	Extension
+472.000000	2.000000	finger_flex_right_flexion	473.000000	Finger Flex.	Right	Flexion
+474.000000	2.000000	do_nothing	475.000000	Do Nothing	n/a	n/a
+476.000000	2.000000	extension_right_extension	477.000000	Extension	Right	Extension
+478.000000	2.000000	thumb_right_extension	479.000000	Thumb	Right	Extension
+480.000000	2.000000	thumb_left_flexion	481.000000	Thumb	Left	Flexion
+482.000000	2.000000	wrist_right	483.000000	Wrist	Right	n/a
+484.000000	2.000000	thumb_right_flexion	485.000000	Thumb	Right	Flexion
+486.000000	2.000000	thumb_left_extension	487.000000	Thumb	Left	Extension
+488.000000	2.000000	wrist_left	489.000000	Wrist	Left	n/a
+490.000000	2.000000	extension_right_extension	491.000000	Extension	Right	Extension
+492.000000	2.000000	wrist_right_extension	493.000000	Wrist	Right	Extension
+494.000000	2.000000	wrist_left	495.000000	Wrist	Left	n/a
+496.000000	2.000000	finger_flex_right_flexion	497.000000	Finger Flex.	Right	Flexion
+498.000000	2.000000	extension_left_extension	499.000000	Extension	Left	Extension
+500.000000	2.000000	grasp_left_flexion	501.000000	Grasp	Left	Flexion
+502.000000	2.000000	finger_flex_right_flexion	503.000000	Finger Flex.	Right	Flexion
+504.000000	2.000000	finger_flex_right_flexion	505.000000	Finger Flex.	Right	Flexion
+506.000000	2.000000	grasp_left_flexion	507.000000	Grasp	Left	Flexion
+508.000000	2.000000	abduction_left_extension	509.000000	Abduction	Left	Extension
+510.000000	2.000000	finger_flex_left_flexion	511.000000	Finger Flex.	Left	Flexion
+512.000000	2.000000	grasp_left_flexion	513.000000	Grasp	Left	Flexion
+514.000000	2.000000	extension_left_extension	515.000000	Extension	Left	Extension
+516.000000	2.000000	extension_right_extension	517.000000	Extension	Right	Extension
+518.000000	2.000000	grasp_right_flexion	519.000000	Grasp	Right	Flexion
+520.000000	2.000000	do_nothing	521.000000	Do Nothing	n/a	n/a
+522.000000	2.000000	wrist_left	523.000000	Wrist	Left	n/a
+524.000000	2.000000	finger_flex_right_flexion	525.000000	Finger Flex.	Right	Flexion
+526.000000	2.000000	wrist_right	527.000000	Wrist	Right	n/a
+528.000000	2.000000	wrist_left_flexion	529.000000	Wrist	Left	Flexion
+530.000000	2.000000	thumb_left_flexion	531.000000	Thumb	Left	Flexion
+532.000000	2.000000	finger_flex_left_flexion	533.000000	Finger Flex.	Left	Flexion
+534.000000	2.000000	grasp_right_flexion	535.000000	Grasp	Right	Flexion
+536.000000	2.000000	wrist_right_flexion	537.000000	Wrist	Right	Flexion
+538.000000	2.000000	finger_flex_left_flexion	539.000000	Finger Flex.	Left	Flexion
+540.000000	2.000000	extension_left_extension	541.000000	Extension	Left	Extension
+542.000000	2.000000	wrist_right	543.000000	Wrist	Right	n/a
+544.000000	2.000000	extension_right_extension	545.000000	Extension	Right	Extension
+546.000000	2.000000	thumb_left_extension	547.000000	Thumb	Left	Extension
+548.000000	2.000000	wrist_left	549.000000	Wrist	Left	n/a
+550.000000	2.000000	thumb_right_extension	551.000000	Thumb	Right	Extension
+552.000000	2.000000	finger_flex_left_flexion	553.000000	Finger Flex.	Left	Flexion
+554.000000	2.000000	grasp_right_flexion	555.000000	Grasp	Right	Flexion
+556.000000	2.000000	extension_right_extension	557.000000	Extension	Right	Extension
+558.000000	2.000000	wrist_right	559.000000	Wrist	Right	n/a
+560.000000	2.000000	extension_right_extension	561.000000	Extension	Right	Extension
+562.000000	2.000000	abduction_right_extension	563.000000	Abduction	Right	Extension
+564.000000	2.000000	abduction_right_extension	565.000000	Abduction	Right	Extension
+566.000000	2.000000	wrist_left_extension	567.000000	Wrist	Left	Extension
+568.000000	2.000000	extension_left_extension	569.000000	Extension	Left	Extension
+570.000000	2.000000	grasp_right_flexion	571.000000	Grasp	Right	Flexion
+572.000000	2.000000	abduction_left_extension	573.000000	Abduction	Left	Extension
+574.000000	2.000000	thumb_right_extension	575.000000	Thumb	Right	Extension
+576.000000	2.000000	thumb_left_extension	577.000000	Thumb	Left	Extension
+578.000000	2.000000	grasp_left_flexion	579.000000	Grasp	Left	Flexion
+580.000000	2.000000	thumb_right_flexion	581.000000	Thumb	Right	Flexion
+582.000000	2.000000	wrist_left	583.000000	Wrist	Left	n/a
+584.000000	2.000000	wrist_right	585.000000	Wrist	Right	n/a
+586.000000	2.000000	extension_left_extension	587.000000	Extension	Left	Extension
+588.000000	2.000000	wrist_right	589.000000	Wrist	Right	n/a
+590.000000	2.000000	extension_left_extension	591.000000	Extension	Left	Extension
+592.000000	2.000000	wrist_right	593.000000	Wrist	Right	n/a
+594.000000	2.000000	finger_flex_right_flexion	595.000000	Finger Flex.	Right	Flexion
+596.000000	2.000000	grasp_right_flexion	597.000000	Grasp	Right	Flexion
+598.000000	2.000000	wrist_left_extension	599.000000	Wrist	Left	Extension
+600.000000	2.000000	extension_right_extension	601.000000	Extension	Right	Extension
+602.000000	2.000000	extension_right_extension	603.000000	Extension	Right	Extension
+604.000000	2.000000	wrist_right	605.000000	Wrist	Right	n/a
+606.000000	2.000000	abduction_right_extension	607.000000	Abduction	Right	Extension
+608.000000	2.000000	thumb_left_extension	609.000000	Thumb	Left	Extension
+610.000000	2.000000	finger_flex_left_flexion	611.000000	Finger Flex.	Left	Flexion
+612.000000	2.000000	extension_right_extension	613.000000	Extension	Right	Extension
+614.000000	2.000000	extension_right_extension	615.000000	Extension	Right	Extension
+616.000000	2.000000	grasp_left_flexion	617.000000	Grasp	Left	Flexion
+618.000000	2.000000	wrist_left	619.000000	Wrist	Left	n/a
+620.000000	2.000000	grasp_right_flexion	621.000000	Grasp	Right	Flexion
+622.000000	2.000000	abduction_left_extension	623.000000	Abduction	Left	Extension
+624.000000	2.000000	wrist_right_extension	625.000000	Wrist	Right	Extension
+626.000000	2.000000	thumb_right_flexion	627.000000	Thumb	Right	Flexion
+628.000000	2.000000	finger_flex_left_flexion	629.000000	Finger Flex.	Left	Flexion
+630.000000	2.000000	wrist_left	631.000000	Wrist	Left	n/a
+632.000000	2.000000	abduction_left_extension	633.000000	Abduction	Left	Extension
+634.000000	2.000000	thumb_right_extension	635.000000	Thumb	Right	Extension
+636.000000	2.000000	grasp_left_flexion	637.000000	Grasp	Left	Flexion
+638.000000	2.000000	wrist_left_flexion	639.000000	Wrist	Left	Flexion
+640.000000	2.000000	wrist_right	641.000000	Wrist	Right	n/a
+642.000000	2.000000	thumb_left_extension	643.000000	Thumb	Left	Extension
+644.000000	2.000000	grasp_left_flexion	645.000000	Grasp	Left	Flexion
+646.000000	2.000000	finger_flex_right_flexion	647.000000	Finger Flex.	Right	Flexion
+648.000000	2.000000	wrist_right_flexion	649.000000	Wrist	Right	Flexion
+650.000000	2.000000	do_nothing	651.000000	Do Nothing	n/a	n/a
+652.000000	2.000000	finger_flex_right_flexion	653.000000	Finger Flex.	Right	Flexion
+654.000000	2.000000	finger_flex_left_flexion	655.000000	Finger Flex.	Left	Flexion
+656.000000	2.000000	grasp_right_flexion	657.000000	Grasp	Right	Flexion
+658.000000	2.000000	wrist_left	659.000000	Wrist	Left	n/a
+660.000000	2.000000	grasp_right_flexion	661.000000	Grasp	Right	Flexion
+662.000000	2.000000	finger_flex_right_flexion	663.000000	Finger Flex.	Right	Flexion
+664.000000	2.000000	finger_flex_left_flexion	665.000000	Finger Flex.	Left	Flexion
+666.000000	2.000000	extension_right_extension	667.000000	Extension	Right	Extension
+668.000000	2.000000	extension_left_extension	669.000000	Extension	Left	Extension
+670.000000	2.000000	thumb_left_flexion	671.000000	Thumb	Left	Flexion
+672.000000	2.000000	grasp_left_flexion	673.000000	Grasp	Left	Flexion
+674.000000	2.000000	extension_left_extension	675.000000	Extension	Left	Extension
+676.000000	2.000000	wrist_left	677.000000	Wrist	Left	n/a
+678.000000	2.000000	extension_left_extension	679.000000	Extension	Left	Extension
+680.000000	2.000000	abduction_right_extension	681.000000	Abduction	Right	Extension
+682.000000	2.000000	extension_left_extension	683.000000	Extension	Left	Extension
+684.000000	2.000000	thumb_right_extension	685.000000	Thumb	Right	Extension
+686.000000	2.000000	wrist_right_flexion	687.000000	Wrist	Right	Flexion
+688.000000	2.000000	finger_flex_right_flexion	689.000000	Finger Flex.	Right	Flexion
+690.000000	2.000000	abduction_left_extension	691.000000	Abduction	Left	Extension
+692.000000	2.000000	grasp_right_flexion	693.000000	Grasp	Right	Flexion
+694.000000	2.000000	thumb_right_extension	695.000000	Thumb	Right	Extension
+696.000000	2.000000	wrist_left	697.000000	Wrist	Left	n/a
+698.000000	2.000000	grasp_left_flexion	699.000000	Grasp	Left	Flexion
+700.000000	2.000000	wrist_left	701.000000	Wrist	Left	n/a
+702.000000	2.000000	grasp_left_flexion	703.000000	Grasp	Left	Flexion
+704.000000	2.000000	grasp_right_flexion	705.000000	Grasp	Right	Flexion
+706.000000	2.000000	thumb_right_extension	707.000000	Thumb	Right	Extension
+708.000000	2.000000	grasp_left_flexion	709.000000	Grasp	Left	Flexion
+710.000000	2.000000	extension_right_extension	711.000000	Extension	Right	Extension
+712.000000	2.000000	extension_left_extension	713.000000	Extension	Left	Extension
+714.000000	2.000000	do_nothing	715.000000	Do Nothing	n/a	n/a
+716.000000	2.000000	extension_left_extension	717.000000	Extension	Left	Extension
+718.000000	2.000000	extension_right_extension	719.000000	Extension	Right	Extension
+720.000000	2.000000	finger_flex_left_flexion	721.000000	Finger Flex.	Left	Flexion
+722.000000	2.000000	finger_flex_right_flexion	723.000000	Finger Flex.	Right	Flexion
+724.000000	2.000000	extension_left_extension	725.000000	Extension	Left	Extension
+726.000000	2.000000	extension_left_extension	727.000000	Extension	Left	Extension
+728.000000	2.000000	extension_right_extension	729.000000	Extension	Right	Extension
+730.000000	2.000000	wrist_left_extension	731.000000	Wrist	Left	Extension
+732.000000	2.000000	wrist_right	733.000000	Wrist	Right	n/a
+734.000000	2.000000	thumb_left_flexion	735.000000	Thumb	Left	Flexion
+736.000000	2.000000	extension_right_extension	737.000000	Extension	Right	Extension
+738.000000	2.000000	thumb_right_flexion	739.000000	Thumb	Right	Flexion
+740.000000	2.000000	wrist_right	741.000000	Wrist	Right	n/a
+742.000000	2.000000	finger_flex_left_flexion	743.000000	Finger Flex.	Left	Flexion
+744.000000	2.000000	grasp_right_flexion	745.000000	Grasp	Right	Flexion
+746.000000	2.000000	grasp_right_flexion	747.000000	Grasp	Right	Flexion
+748.000000	2.000000	wrist_left_flexion	749.000000	Wrist	Left	Flexion
+750.000000	2.000000	finger_flex_left_flexion	751.000000	Finger Flex.	Left	Flexion
+752.000000	2.000000	extension_right_extension	753.000000	Extension	Right	Extension
+754.000000	2.000000	wrist_right_extension	755.000000	Wrist	Right	Extension
+756.000000	2.000000	finger_flex_right_flexion	757.000000	Finger Flex.	Right	Flexion
+758.000000	2.000000	wrist_right	759.000000	Wrist	Right	n/a
+760.000000	2.000000	thumb_left_extension	761.000000	Thumb	Left	Extension
+762.000000	2.000000	finger_flex_right_flexion	763.000000	Finger Flex.	Right	Flexion
+764.000000	2.000000	wrist_right	765.000000	Wrist	Right	n/a
+766.000000	2.000000	wrist_left	767.000000	Wrist	Left	n/a
+768.000000	2.000000	finger_flex_left_flexion	769.000000	Finger Flex.	Left	Flexion
+770.000000	2.000000	thumb_left_extension	771.000000	Thumb	Left	Extension
+772.000000	2.000000	extension_left_extension	773.000000	Extension	Left	Extension
+774.000000	2.000000	abduction_left_extension	775.000000	Abduction	Left	Extension
+776.000000	2.000000	abduction_right_extension	777.000000	Abduction	Right	Extension
+778.000000	2.000000	abduction_right_extension	779.000000	Abduction	Right	Extension
+780.000000	2.000000	grasp_left_flexion	781.000000	Grasp	Left	Flexion
+782.000000	2.000000	wrist_left	783.000000	Wrist	Left	n/a

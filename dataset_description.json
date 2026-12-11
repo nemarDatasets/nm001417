@@ -1,0 +1,50 @@
+{
+  "Name": "Data from: Gesture encoding in human left precentral gyrus neuronal ensembles",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate Gesture Encoding Processing Pipeline (Vargas-Irwin et al., 2025)",
+      "Description": "20 ms binned threshold crossings and 250-5000 Hz spike-band power (8th-order IIR Butterworth), smoothed with a 200 ms Gaussian kernel, filtered to task-modulated features, and epoched into 2.0 s windows (50 bins pre-go + 50 bins post-go) as released in Dryad doi:10.5061/dryad.cvdncjtcq."
+    },
+    {
+      "Name": "NEMAR BIDS-iEEG Converter",
+      "Version": "1.0.0"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Vargas-Irwin, Carlos E",
+    "Hosman, Tommy",
+    "Gusman, Jacob T",
+    "Pun, Tsam Kiu",
+    "Simeral, John D",
+    "Singer-Clark, Tyler",
+    "Kapitonava, Anastasia",
+    "Nicolas, Claire",
+    "Shah, Nishal P",
+    "Avansino, Donald",
+    "Kamdar, Foram",
+    "Williams9, Ziv",
+    "Henderson, Jaimie M",
+    "Hochberg, Leigh R"
+  ],
+  "EthicsApprovals": [
+    "This study was performed with permissions of U.S. Food and Drug Administration (Investigational Device Exemption #G090003; CAUTION: Investigational Device. Limited by Federal Law to Investigational Use) and the Institutional Review Boards of Massachusetts General Hospital, VA Providence Healthcare System, Brown University, and Stanford University."
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.cvdncjtcq",
+    "https://doi.org/10.1038/s42003-025-08557-z",
+    "https://doi.org/10.1101/2024.08.23.608325",
+    "https://github.com/cvargasi/GestureEncoding/"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.cvdncjtcq",
+      "DOI": "10.5061/dryad.cvdncjtcq",
+      "Version": "2"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Vargas-Irwin et al. (2025), Communications Biology (doi:10.1038/s42003-025-08557-z) and Dryad doi:10.5061/dryad.cvdncjtcq."
+}

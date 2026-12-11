@@ -1,0 +1,23 @@
+{
+  "TaskName": "gesture",
+  "TaskDescription": "Attempted hand-gesture execution (closedloop blocks) by BrainGate2 participant sub-T11. Concatenated 2.0 s trial epochs (50 bins pre-go and 50 bins post-go at 50 Hz / 20 ms bins).",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeAndBandPowerSmoothing": {
+      "BandpassHz": "250-5000 Hz (8th-order IIR Butterworth)",
+      "BinSizeMs": 20,
+      "GaussianSmoothingMs": 200,
+      "FeatureSelection": "Task-modulated Utah-array features (threshold crossings or spike-band power)"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 954.0,
+  "RecordingType": "epoched",
+  "EpochLength": 2.0,
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 227,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
