@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Data from: Gesture encoding in human left precentral gyrus neuronal ensembles",
+  "description": "Pre-epoched, smoothed intracortical neural recordings from Utah microelectrode arrays in left precentral gyrus of two BrainGate2 clinical trial participants performing hand gestures. The dataset contains 8,249 trials in 20 ms bins (threshold crossings and spike-band power) from open-loop and closed-loop blocks across 8 sessions. It is a BIDS iEEG derivative of the Dryad release accompanying a study of gesture encoding in neuronal ensembles.",
+  "methods_description": "Utah microelectrode array recordings were processed into 20 ms binned threshold crossings and 250-5000 Hz spike-band power (8th-order IIR Butterworth). The features were smoothed with a 200 ms Gaussian kernel, filtered to task-modulated features, and epoched into 2.0 s windows around the go cue. The epochs were converted to BrainVision files with events encoding the go cue, dendrogram group, hand laterality, and flexion/extension.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Vargas-Irwin, Carlos E": {
       "orcid": "0000-0002-3526-3754",
@@ -125,8 +130,55 @@
           "scheme": "ROR"
         }
       ]
+    },
+    "Williams, Ziv": {
+      "orcid": "0000-0002-0017-0048"
     }
   },
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "gesture encoding"
+    },
+    {
+      "term": "precentral gyrus"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "BrainGate"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "threshold crossings"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "Gestures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005819"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.cvdncjtcq",
@@ -154,54 +206,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Gesture encoding in human left precentral gyrus neuronal ensembles",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "856 MB (33 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS iEEG derivative of intracortical recordings from Utah microelectrode arrays in left precentral gyrus of two BrainGate2 clinical trial participants performing hand gestures. It contains 8,249 pre-epoched, smoothed 20 ms binned trials (threshold crossings and spike-band power) from open-loop and closed-loop blocks across 8 sessions. The data support analysis of how neuronal ensembles encode gestures.",
-  "methods_description": "20 ms binned threshold crossings and 250-5000 Hz spike-band power (8th-order IIR Butterworth) were computed, smoothed with a 200 ms Gaussian kernel, restricted to task-modulated features, and epoched into 2.0 s windows around the go cue. Epochs were concatenated into BrainVision IEEE_FLOAT_32 files during BIDS conversion.",
-  "keywords": [
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "gesture encoding"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "BrainGate"
-    },
-    {
-      "term": "hand gestures"
-    }
-  ],
-  "source_hash": "44ea92961584882dee5da2458fddde7f47b884fabe99cd332c2576b465ec0c48"
+  "source_hash": "c6b88ada1f5a27b828227562ebfd053146a7d8b999a48bfd09fa474a82be6748"
 }
