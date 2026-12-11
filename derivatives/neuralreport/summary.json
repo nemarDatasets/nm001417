@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T13:22:20+00:00",
+  "generated_at": "2026-12-11T13:45:34+00:00",
   "dataset_id": "nm001417",
   "dataset_title": "Data from: Gesture encoding in human left precentral gyrus neuronal ensembles",
   "modality": "ieeg",
@@ -213,7 +213,7 @@
       "study": "NemarBidsIeeg",
       "task": "Other",
       "device": "iEEG",
-      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T132215Z_validation.html",
+      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T134519Z_validation.html",
       "snapshot_key": "nemarbidsieeg_light",
       "figures": {},
       "primary": null,
@@ -231,30 +231,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "c455ee2d43f398a7",
+      "cache_root": "c9d2b9652344ce1a",
       "complete": true
     },
-    "generated_at": "2026-12-11T13:22:15+00:00",
-    "invocation_id": "bea0eb111b024d1a9957f6cc9d8f1de2",
+    "generated_at": "2026-12-11T13:45:19+00:00",
+    "invocation_id": "dcf66c1912244a5d8eaadb6633f9ddb5",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00023014843463897705,
-        "overview": 0.0008558034896850586,
-        "data_volume": 0.0050149112939834595,
-        "study_overview": 0.2583398222923279,
-        "sensor3d": 0.00013746321201324463,
-        "events": 0.0349908173084259,
-        "evoked": 3.3974647521972656e-06,
-        "decoding": 1.8775463104248047e-06,
-        "drop_grid": 2.086162567138672e-06,
-        "encoding": 1.8924474716186523e-06,
-        "connectivity": 1.6540288925170898e-06,
-        "config": 0.004594698548316956,
-        "runtime": 0.00012128055095672607
+        "verdict": 0.00024521350860595703,
+        "overview": 0.0009504705667495728,
+        "data_volume": 0.004415437579154968,
+        "study_overview": 4.940730407834053,
+        "sensor3d": 0.00014519691467285156,
+        "events": 0.03411206603050232,
+        "evoked": 3.11434268951416e-06,
+        "decoding": 2.175569534301758e-06,
+        "drop_grid": 2.6971101760864258e-06,
+        "encoding": 2.3692846298217773e-06,
+        "connectivity": 1.4007091522216797e-06,
+        "config": 0.2818470150232315,
+        "runtime": 0.00013415515422821045
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -262,7 +262,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-11T13:22:15+00:00",
+      "recorded_at": "2026-12-11T13:45:19+00:00",
       "context": {
         "study": "NemarBidsIeeg",
         "task": null,
@@ -270,19 +270,19 @@
         "cluster": "inline",
         "analysis": "f75121dec4aa39ffdbd49bafbe5a535055a0e17a0dd5e140bc479b191196ea57"
       },
-      "total_s": 0.7959321588277817,
-      "accounted_s": 0.6623082011938095,
-      "overhead_s": 0.13362395763397217,
+      "total_s": 9.30649533867836,
+      "accounted_s": 6.082512974739075,
+      "overhead_s": 3.2239823639392853,
       "phases": {
-        "events loading (Study.run)": 0.28966306149959564,
-        "events url map": 0.012206286191940308,
-        "figures build": 0.0008513927459716797,
-        "verdict": 0.00027970969676971436,
-        "report + figures": 0.35930775105953217
+        "events loading (Study.run)": 0.2970965802669525,
+        "events url map": 0.019947737455368042,
+        "figures build": 0.001240953803062439,
+        "verdict": 0.0004232078790664673,
+        "report + figures": 5.763804495334625
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T132215Z_validation.single.html"
+    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T134519Z_validation.single.html"
   },
   "failures": []
 }
