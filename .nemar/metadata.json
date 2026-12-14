@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Data from: Gesture encoding in human left precentral gyrus neuronal ensembles",
-  "description": "Pre-epoched, smoothed intracortical neural recordings from Utah microelectrode arrays in left precentral gyrus of two BrainGate2 clinical trial participants performing hand gestures. The dataset contains 8,249 trials in 20 ms bins (threshold crossings and spike-band power) from open-loop and closed-loop blocks across 8 sessions. It is a BIDS iEEG derivative of the Dryad release accompanying a study of gesture encoding in neuronal ensembles.",
-  "methods_description": "Utah microelectrode array recordings were processed into 20 ms binned threshold crossings and 250-5000 Hz spike-band power (8th-order IIR Butterworth). The features were smoothed with a 200 ms Gaussian kernel, filtered to task-modulated features, and epoched into 2.0 s windows around the go cue. The epochs were converted to BrainVision files with events encoding the go cue, dendrogram group, hand laterality, and flexion/extension.",
+  "description": "Pre-epoched, smoothed intracortical recordings from Utah microelectrode arrays in left precentral gyrus of two BrainGate2 clinical trial participants performing hand gestures. The BIDS iEEG derivative contains 8,249 trials across 8 sessions, with 20 ms binned threshold crossings and spike-band power features epoched into 2.0 s windows around the go cue. Trial annotations include go-cue onset, dendrogram group, hand laterality and flexion/extension. The data support analysis of gesture encoding by neuronal ensembles in human motor cortex.",
+  "methods_description": "Utah microelectrode array recordings from left precentral gyrus were processed into 20 ms binned threshold crossings and 250-5000 Hz spike-band power (8th-order IIR Butterworth). The features were smoothed with a 200 ms Gaussian kernel, filtered to task-modulated features, and epoched into 100 bins (1.0 s pre-go and 1.0 s post-go). Sessions included open-loop and closed-loop blocks, and were converted to BrainVision format at 50 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -143,25 +143,11 @@
       "term": "Utah array"
     },
     {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
+    },
+    {
       "term": "gesture encoding"
-    },
-    {
-      "term": "precentral gyrus"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "BrainGate"
-    },
-    {
-      "term": "hand gestures"
-    },
-    {
-      "term": "spike-band power"
-    },
-    {
-      "term": "threshold crossings"
     },
     {
       "term": "Motor Cortex",
@@ -169,14 +155,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+      "term": "iEEG"
     },
     {
-      "term": "Gestures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005819"
+      "term": "BrainGate2"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "spike-band power"
     }
   ],
   "related_identifiers": [
@@ -221,7 +209,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "c6b88ada1f5a27b828227562ebfd053146a7d8b999a48bfd09fa474a82be6748"
+  "source_hash": "06127a66bbc62cb9a1aaed1d8fd7fba66b0421a6ab320836ca47e44705436296"
 }
